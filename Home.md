@@ -5,7 +5,7 @@ if you are using ssh-keys, don't forget:
     * Linux: /home/%username%/.ssh/config 
     * MacOS: /Users/%username%/.ssh/config
 
-<br>  `Hostname %example.com/IP-address`
+<br>  `Hostname %example.com%/IP-address`
 <br>  `IdentityFile /home/%username%/.ssh/public_keyfile`
   
 * Restart ssh-service
