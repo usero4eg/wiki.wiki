@@ -1,11 +1,12 @@
 * Create a new repo and push it to GitHub
 if you are using ssh-keys, don't forget:
 * Set keys which will be using to establish GitHub connection:
+    
     * Linux: /home/%username%/.ssh/config 
     * MacOS: /Users/%username%/.ssh/config
 
 <br>  `Hostname %example.com/IP-address`
-      `IdentityFile /home/%username%/.ssh/public_keyfile`
+<br>  `IdentityFile /home/%username%/.ssh/public_keyfile`
   
 * Restart ssh-service
 
